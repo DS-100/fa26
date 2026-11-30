@@ -5,3 +5,11 @@ date: 2026-11-30
 ---
 
 1. Welcome to [Week {{page.week}}](#week-{{page.week}}) of Data 100!
+
+**Important Ed Threads:**<br>
+[Lecture 26: Case Study (Racial Disparity in Healthcare)](https://edstem.org/us/courses/102680/discussion/8553752)<br> 
+[Homework 8](https://edstem.org/us/courses/102680/discussion/8543913)<br>
+[Quizterm 3 Logistics](https://edstem.org/us/courses/102680/discussion/8535977)<br>
+
+**Assignments:**<br>
+[Homework 8](https://drive.google.com/file/d/1_3yMcwGfs25vhI8vqmbT6MkhLNOQsI3P/view?usp=sharing) released! Due November 30.<br>
