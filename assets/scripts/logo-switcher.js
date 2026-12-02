@@ -30,6 +30,8 @@
   const baseUrl = (scheduleElement.dataset.baseurl || '').replace(/\/$/, '');
   const logoPath = selectedLogo.path.replace(/^\//, '');
   const logoUrl = `${baseUrl}/${logoPath}`;
+  const requestedZoom = Number(selectedLogo.zoom);
+  const zoom = Number.isFinite(requestedZoom) && requestedZoom > 0 ? requestedZoom : 1;
 
   if (logo instanceof HTMLImageElement) {
     logo.src = logoUrl;
@@ -38,4 +40,8 @@
     logo.style.backgroundImage = `url("${logoUrl}")`;
     if (selectedLogo.name) logo.setAttribute('aria-label', selectedLogo.name);
   }
+
+  requestAnimationFrame(() => {
+    logo.style.transform = `scale(${zoom})`;
+  });
 })();

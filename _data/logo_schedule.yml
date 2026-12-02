@@ -16,3 +16,9 @@ special_logos:
   #   start: 2027-03-14
   #   end: 2027-03-17
   #   path: assets/branding/panda-st-pattys-logo.png
+  - name: Winter
+    start: 2026-12-01
+    end: 2026-12-31
+    path: assets/branding/polars-winter-logo.png
+    # enlarging logo to match default logo visually
+    zoom: 2.05
