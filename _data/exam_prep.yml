@@ -39,6 +39,8 @@ exam_prep:
     
     
   # note for henry: put all remaining exam preps between here
+  - slug: "12"
+    date: 2026-11-30
 
   # and here
   - title: "RRR Week"
