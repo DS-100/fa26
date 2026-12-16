@@ -47,9 +47,7 @@ module Jekyll
 
         @file_extension = extension
         @comment_chars = comment_chars
-        # rubocop:disable Lint/NonLocalExitFromIterator
-        return
-        # rubocop:enable Lint/NonLocalExitFromIterator
+        return # rubocop:disable Lint/NonLocalExitFromIterator
       end
 
       raise ArgumentError,
@@ -84,7 +82,7 @@ module Jekyll
       [true, false].include?(value)
     end
 
-    def to_boolean(value)
+    def to_boolean(value) # rubocop:disable Naming/PredicateMethod
       unless string_boolean?(value)
         raise ArgumentError,
               "value must be 'true' or 'false' not '#{value}' (type #{value.class})"

@@ -49,7 +49,7 @@ end
 
 def nicely_print(hash)
   hash.each_value do |values|
-    values.each { |item| }
+    values.each { |item| warn "  - #{item}" }
   end
 end
 
