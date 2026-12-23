@@ -2,10 +2,9 @@
 layout: page
 title: Graduate Project
 nav_order: 7
-nav_exclude: true
+nav_exclude: false
 description: Specifications for the grad project for Data 200.
 markdown: kramdown
-
 ---
 
 
